@@ -1,0 +1,145 @@
+
+.admin-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  color: #eaf0f6;
+}
+
+.admin-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.admin-intro p {
+  color: #4bd5a6;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.admin-intro h2 {
+  margin: 5px 0;
+  font-size: 27px;
+}
+
+.admin-intro span {
+  color: #9aabba;
+}
+
+.admin-intro button,
+.admin-table-card button {
+  padding: 9px 13px;
+  border: none;
+  border-radius: 8px;
+  background: #246b56;
+  color: white;
+  cursor: pointer;
+}
+
+.admin-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.admin-stat-card {
+  background: #1b2b3b;
+  border: 1px solid #304457;
+  border-radius: 13px;
+  padding: 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.admin-stat-card svg {
+  color: #4bd5a6;
+}
+
+.admin-stat-card span {
+  color: #9aabba;
+  font-size: 13px;
+}
+
+.admin-stat-card h3 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 10px;
+  border-bottom: 1px solid #304457;
+}
+
+.admin-tabs button {
+  padding: 12px 16px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #aebdca;
+  cursor: pointer;
+}
+
+.admin-tabs button.active {
+  color: #4bd5a6;
+  border-bottom-color: #4bd5a6;
+}
+
+.admin-table-card {
+  background: #1b2b3b;
+  padding: 20px;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.admin-table-scroll {
+  overflow-x: auto;
+}
+
+.admin-table-card table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.admin-table-card th,
+.admin-table-card td {
+  padding: 13px;
+  text-align: left;
+  border-bottom: 1px solid #304457;
+  font-size: 13px;
+}
+
+.admin-table-card th {
+  color: #9aabba;
+}
+
+.admin-table-card select {
+  padding: 7px;
+  background: #26394b;
+  color: white;
+  border: 1px solid #40566b;
+  border-radius: 6px;
+}
+
+.admin-error {
+  color: #ffaaaa;
+}
+
+.admin-success {
+  color: #72e1b4;
+}
+
+@media (max-width: 700px) {
+  .admin-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .admin-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

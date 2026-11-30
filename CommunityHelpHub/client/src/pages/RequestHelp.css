@@ -1,0 +1,73 @@
+
+.request-page {
+  color: #f1f5f9;
+  padding: 30px;
+  max-width: 850px;
+}
+
+.request-header h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.request-header p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.request-form {
+  background: #172338;
+  padding: 28px;
+  border: 1px solid #293b52;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.request-form label {
+  color: #dbeafe;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.request-form input,
+.request-form select,
+.request-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #34465e;
+  border-radius: 8px;
+  background: #0f1b2d;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.request-form input:focus,
+.request-form select:focus,
+.request-form textarea:focus {
+  border-color: #10b981;
+}
+
+.request-form button {
+  margin-top: 15px;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #10b981;
+  color: #06251d;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.request-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.request-message {
+  color: #34d399;
+}

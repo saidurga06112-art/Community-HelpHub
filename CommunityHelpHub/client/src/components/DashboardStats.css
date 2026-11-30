@@ -1,0 +1,118 @@
+
+.dashboard-stats {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.stats-heading {
+  margin-bottom: 22px;
+}
+
+.stats-heading h2 {
+  color: #f1f5f9;
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+.stats-heading p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 23px;
+  background: #172536;
+  border: 1px solid #293b50;
+  border-radius: 16px;
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  border-color: #10b981;
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.stat-icon.blue {
+  color: #60a5fa;
+  background: #1e3a5f;
+}
+
+.stat-icon.green {
+  color: #34d399;
+  background: #064e3b;
+}
+
+.stat-icon.purple {
+  color: #c084fc;
+  background: #3b2160;
+}
+
+.stat-icon.orange {
+  color: #fb923c;
+  background: #5c3018;
+}
+
+.stat-icon.pink {
+  color: #f472b6;
+  background: #581c3d;
+}
+
+.stat-icon.cyan {
+  color: #22d3ee;
+  background: #164e63;
+}
+
+.stat-card p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.stat-card h3 {
+  color: #f8fafc;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.stats-message {
+  color: #94a3b8;
+}
+
+.stats-error {
+  color: #f87171;
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

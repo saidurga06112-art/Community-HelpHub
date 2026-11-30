@@ -1,0 +1,99 @@
+
+.volunteers-page {
+  padding: 25px 30px;
+  color: #f1f5f9;
+}
+
+.volunteers-heading h2 {
+  margin-bottom: 8px;
+}
+
+.volunteers-heading p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.volunteer-search {
+  width: 100%;
+  max-width: 450px;
+  padding: 13px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1px solid #34465e;
+  background: #172338;
+  color: white;
+  margin-bottom: 25px;
+  outline: none;
+}
+
+.volunteer-search:focus {
+  border-color: #10b981;
+}
+
+.volunteer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.volunteer-card {
+  background: #172338;
+  border: 1px solid #293b52;
+  border-radius: 14px;
+  padding: 25px;
+  text-align: center;
+}
+
+.volunteer-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background: #10b981;
+  color: #06251d;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 0 auto 15px;
+}
+
+.volunteer-card h3 {
+  margin-bottom: 5px;
+}
+
+.volunteer-role {
+  color: #34d399;
+  font-size: 13px;
+}
+
+.volunteer-card p {
+  color: #cbd5e1;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.volunteer-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #164536;
+  color: #34d399;
+  font-size: 12px;
+}
+
+.no-volunteers {
+  text-align: center;
+  padding: 40px;
+  background: #172338;
+  border-radius: 12px;
+}
+
+.no-volunteers span {
+  font-size: 40px;
+}
+
+.no-volunteers p,
+.volunteer-error {
+  color: #94a3b8;
+}
